@@ -2,6 +2,9 @@
 
 An end-to-end machine learning pipeline that predicts toxicity across 12 Tox21 assay endpoints, ranks molecules by risk, and serves predictions through a REST API and a serverless batch pipeline on AWS.
 
+# Streamlit deployment
+https://admet-platform-bd3929ybr9xp2mgd5w6bpe.streamlit.app/
+
 ## Architecture
 
 ```
