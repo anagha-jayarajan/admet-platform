@@ -1,0 +1,6 @@
+-r requirements-api.txt
+mlflow
+pytest
+httpx
+requests
+boto3
